@@ -83,8 +83,10 @@ Next install all required fts-software by running:
 yum install wget
 wget https://fts-repo.web.cern.ch/fts-repo/fts3-prod-el7.repo
 wget https://dmc-repo.web.cern.ch/dmc-repo/dmc-el7.repo
+wget https://fts-repo.web.cern.ch/fts-repo/fts3-depend-el7.repo
 mv fts3-prod-el7.repo /etc/yum.repos.d/
 mv dmc-el7.repo /etc/yum.repos.d/
+mv fts3-depend-el7.repo /etc/yum.repos.d/
 yum update
 yum install epel-release
 yum install centos-release-scl-rh
